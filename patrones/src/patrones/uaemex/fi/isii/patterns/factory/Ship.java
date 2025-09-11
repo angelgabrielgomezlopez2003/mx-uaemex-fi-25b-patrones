@@ -15,6 +15,7 @@ public class Ship implements Factory , Prototype{
     
     @Override
     public Prototype clone(){
-        return null;
+        Ship clonedShip = new Ship();
+        return clonedShip;
     }
 }
